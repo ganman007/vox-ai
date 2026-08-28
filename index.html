@@ -1,0 +1,42 @@
+<!doctype html>
+<html class="dark" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOX.AI - Institutional Grade Speech Intelligence</title>
+    <meta name="description" content="Institutional-grade speech intelligence platform for precision transcription and acoustic models." />
+    <script>
+      // Safeguard window.fetch against environments where window.fetch has only a getter
+      (function() {
+        try {
+          var originalFetch = window.fetch;
+          if (originalFetch) {
+            try {
+              Object.defineProperty(window, 'fetch', {
+                get: function() { return originalFetch; },
+                set: function(val) { originalFetch = val; },
+                configurable: true,
+                enumerable: true
+              });
+            } catch (e) {
+              // Ignore if already configured or sealed
+            }
+          }
+        } catch (err) {
+          // Ignore
+        }
+      })();
+    </script>
+    <!-- Fonts: Inter & Sora -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&family=Geist:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-[#050505] text-[#e1e2ee] font-sans antialiased selection:bg-[#0066FF] selection:text-white min-h-screen overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
+

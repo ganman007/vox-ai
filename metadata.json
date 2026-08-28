@@ -1,0 +1,1 @@
+{"name":"VOX.AI","description":"Institutional-grade speech intelligence platform for precision transcription, Kokoro-82M neural TTS text-to-audio engine (q4, q8, fp32), acoustic models, and real-time audio analysis.","requestFramePermissions":["microphone"],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
